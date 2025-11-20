@@ -13,7 +13,7 @@ function App() {
           <h2 className="app-name">Minority X-Change</h2>
         </div>
    
-      </div className="nav-right">
+      <div className="nav-right">
         <button className="nav-btn nav-browser">Browse</button>
         <button className="nav-btn nav-siginin">Sign In</button>
       </div>
