@@ -14,7 +14,7 @@ function App() {
         </div>
    
       </div className="nav-right">
-        <button className="nav-btn">Browse</button>
+        <button className="nav-btn nav-browser">Browse</button>
         <button className="nav-btn nav-siginin">Sign In</button>
       </div>
     </nav>
