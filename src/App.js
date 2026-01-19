@@ -20,7 +20,7 @@ function App() {
     </nav>
 
     <main className="main-page">
-      <NewHomes />
+      {/* <NewHomes /> */}
     </main>
    </div>
     
