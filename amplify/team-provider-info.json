@@ -10,6 +10,14 @@
       "StackName": "amplify-seniorprojecttest-staging-a2247",
       "StackId": "arn:aws:cloudformation:us-east-2:983883744468:stack/amplify-seniorprojecttest-staging-a2247/002b6c50-b340-11f0-ac43-027c0763ba09",
       "AmplifyAppId": "d2pmgqp3pt854a"
+    },
+    "categories": {
+      "auth": {
+        "MinorityXChange": {}
+      },
+      "api": {
+        "SeniorProjectTest": {}
+      }
     }
   }
 }
